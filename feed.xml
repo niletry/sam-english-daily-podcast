@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>英语听说训练</title>
-<link>https://niletry.github.io/sam-english-daily-podcast/</link>
-<atom:link href="https://niletry.github.io/sam-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://english.easyopen.work/</link>
+<atom:link href="https://english.easyopen.work/feed.xml" rel="self" type="application/rss+xml"/>
 <description>每天一课 A2-A3 级别英语听说训练：日常场景对话、慢速跟读、重点句型和中文讲解。AI Generated</description>
 <language>zh-CN</language>
 <itunes:author>sam</itunes:author>
 <itunes:owner><itunes:name>sam</itunes:name><itunes:email>nile.black@gmail.com</itunes:email></itunes:owner>
-<itunes:image href="https://niletry.github.io/sam-english-daily-podcast/cover.jpg"/>
+<itunes:image href="https://english.easyopen.work/cover.jpg"/>
 <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
@@ -16,7 +16,7 @@
 <title>每日英语听说 Lesson 2: At a Small Restaurant</title>
 <description>在小餐厅点餐：要一张两人桌、请推荐、点鸡肉饭和沙拉、结账刷卡。正常与慢速对话、句型讲解、跟读和小测验。AI Generated</description>
 <pubDate>Mon, 28 Dec 2026 00:14:00 GMT</pubDate>
-<enclosure url="https://niletry.github.io/sam-english-daily-podcast/lesson2.mp3" length="8904932" type="audio/mpeg"/>
+<enclosure url="https://english.easyopen.work/lesson2.mp3" length="8904932" type="audio/mpeg"/>
 <guid isPermaLink="false">sam-english-lesson-2</guid>
 <itunes:duration>555</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +25,7 @@
 <title>每日英语听说 Lesson 1: At a Coffee Shop</title>
 <description>在咖啡店点单：I would like、大小杯、热饮、多少钱、刷卡付款。正常与慢速对话、句型讲解、跟读和小测验。AI Generated</description>
 <pubDate>Sun, 27 Dec 2026 08:30:00 GMT</pubDate>
-<enclosure url="https://niletry.github.io/sam-english-daily-podcast/lesson1.mp3" length="7441508" type="audio/mpeg"/>
+<enclosure url="https://english.easyopen.work/lesson1.mp3" length="7441508" type="audio/mpeg"/>
 <guid isPermaLink="false">sam-english-lesson-1</guid>
 <itunes:duration>463</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
